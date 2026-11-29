@@ -1,3 +1,6 @@
+Tier: Running
+What runs: Docker compose stack, clips to `C:\ring-clips`.
+
 # Status
 
 Current state only. What this is and the decisions behind it: [`README.md`](README.md).
