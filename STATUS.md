@@ -7,7 +7,7 @@ Current state only. What this is and the decisions behind it: [`README.md`](READ
 
 ## Waiting on Lauren
 
-- The doorbell battery read 10% on 2026-11-19. Charge it (planned for the weekend of 2026-11-21).
+(none)
 
 ## In progress
 
@@ -25,4 +25,5 @@ Current state only. What this is and the decisions behind it: [`README.md`](READ
 - MQTT (1883) and the RTSP relay (8554) are published on 127.0.0.1 only (PR #2, merged 2026-11-19). An independent review passed it.
 - `cleanup` deletes clips older than `RETENTION_DAYS` (3).
 - Survives a reboot. Confirmed by a reboot test once Docker Desktop's "Start Docker Desktop when you sign in" was turned on.
+- Doorbell battery charge item closed (Lauren, 2026-11-30: "move it to done").
 - Phone access through Tailscale and the Home Assistant app works on Lauren's phone. Steps for adding another phone are in `SETUP_NOTES.md`.
